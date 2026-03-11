@@ -1,0 +1,71 @@
+body{
+    margin: 0;
+    font-family:'Times New Roman', Times, serif;
+    background-color: #ffffff;
+    background-image: url("signup\ background.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    height: 100vh;
+}
+
+form{
+    padding: 25px;
+    
+}
+
+.con{
+    width: 400px;
+    height: 450px;
+    margin: 100px auto;
+    padding: 20px;
+    background-color: rgba(255, 255, 255, 0.5);
+    border-radius: 10px;
+    box-shadow: rgba(50, 50, 93, 0.25) 0px 50px 100px -20px, 
+    rgba(0, 0, 0, 0.3) 0px 30px 60px -30px, 
+    rgba(10, 37, 64, 0.35) 0px -2px 6px 0px;
+}
+
+.terms{
+    margin-top: 20px;
+}
+
+.terms input{
+    margin-right: 5px;
+}
+
+.signin{
+    margin-top: 10px;
+    text-align: center;
+}
+
+.title{
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.input-field{
+    width: 150px;
+    padding: 8px;
+    margin-bottom: 20px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+.btn-submit{
+    padding:  10px 20px;
+    margin-top: 50px;
+    width: 50%;
+    background-color: red;
+    color: #ffffff;
+    align-items: center;
+    display: block;
+    margin: 50px auto;
+    border-radius: 10px;
+    border: none;
+}
+
+.btn-submit:hover{
+    transform: scale(1.1);
+    cursor: pointer;
+}

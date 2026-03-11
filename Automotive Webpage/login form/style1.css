@@ -1,0 +1,63 @@
+.form{
+    display: flex;
+    flex-direction: column;
+    height: 500px;
+    width: 400px;
+    border: 1px solid white;
+    margin: auto;
+    margin-top: 50px;
+    background-color: #ffff;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.5);
+    border-radius: 25px;
+}
+.title{
+
+    text-align: center;
+    margin: 50px; ;
+    font-size: 2rem;
+    border-bottom: 4px solid rgba(255, 255, 255, 0.445);
+}
+.container{
+    display: flex;
+    flex-direction: column;
+    height: 750px;
+    width: 500px;
+    margin: auto;
+    margin-top: 50px;
+    background-color: #ffff;
+    box-shadow: 0 4px 10px lightgray(0, 0, 0, 0.1);
+    border-radius: 25px;
+}
+.box{
+    
+    padding: 12px;
+    margin: 20px;
+    width: 85%;
+    border-radius: 20px;
+    border: 2px solid #ccc;
+    background-color: white(0, 0, 0, 0.5);
+    box-shadow: inset -3px -3px white(0, 0, 0, 0.5)
+
+}
+.btn{
+    padding:  10px 20px;
+    margin-top: 50px;
+    width: 50%;
+    background:url();
+    box-shadow: #ccc;
+    border-radius: 5px;
+    outline: none;
+    font-size: 1rem;
+    align-items: center;
+    display: block;
+    margin: 50px auto; 
+      
+}
+submit:hover{
+
+    cursor: pointer;
+    background-color: beige;
+}
+::placeholder{
+    color: rgba(211, 211, 211, 0.856);
+}
